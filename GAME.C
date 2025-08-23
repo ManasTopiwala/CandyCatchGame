@@ -65,3 +65,4 @@ void main()
 	goto start;
 	getch();
 }
+
